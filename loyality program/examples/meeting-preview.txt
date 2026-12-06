@@ -1,0 +1,59 @@
+FineTray | Message preview | 2026-12-04 | Fictional data · No delivery
+
+Asha (C101) | Push notification | Feedback request
+  Why: Most recent completed order: paneer biryani, yesterday.
+  One for the kitchen, Asha
+  How was your paneer biryani? Tell us one thing to keep or change.
+
+Asha (C101) | WhatsApp | Feedback request
+  Why: Most recent completed order: paneer biryani, yesterday.
+  Hi Asha, how was your paneer biryani? If you could send one note to the chef, what would it say?
+
+Ravi (C102) | Push notification | Playful food nudge
+  Why: Pizza ordered on 4 different Fridays in the last 60 days.
+  Friday has a suggestion
+  Ravi, your calendar says Friday. Your menu says margherita pizza. Shall we call it a plan?
+
+Ravi (C102) | WhatsApp | Playful food nudge
+  Why: Pizza ordered on 4 different Fridays in the last 60 days.
+  Hi Ravi, we have a very serious Friday question: is it a margherita pizza kind of day?
+
+Meera (C103) | Push notification | Welcome back
+  Why: 21 days since last visit; usual gap is 7 days across 4 visit dates.
+  Hello again, Meera
+  In the mood for filter coffee? Drop by whenever you’re in the neighbourhood.
+
+Meera (C103) | WhatsApp | Welcome back
+  Why: 21 days since last visit; usual gap is 7 days across 4 visit dates.
+  Hi Meera, fancy stopping by for filter coffee? It would be lovely to see you whenever you’re nearby.
+
+Dev (C104) | Push notification | NO DRAFT
+  Why: No explicit feedback opt-in for this channel.
+
+Dev (C104) | WhatsApp | NO DRAFT
+  Why: No explicit feedback opt-in for this channel.
+
+Nisha (C105) | Push notification | NO DRAFT
+  Why: Promo contact limit: previous contact on 2026-12-02; wait at least 7 days.
+
+Nisha (C105) | WhatsApp | NO DRAFT
+  Why: Promo contact limit: previous contact on 2026-12-02; wait at least 7 days.
+
+Kabir (C106) | Push notification | NO DRAFT
+  Why: No completed order on or before the preview date.
+
+Kabir (C106) | WhatsApp | NO DRAFT
+  Why: No completed order on or before the preview date.
+
+Ishaan (C107) | Push notification | NO DRAFT
+  Why: No explicit promo opt-in for this channel.
+
+Ishaan (C107) | WhatsApp | Playful food nudge
+  Why: Starters ordered on 4 different Fridays in the last 60 days.
+  Hi Ishaan, we have a very serious Friday question: is it a paneer tikka kind of day?
+
+Leela (C108) | Push notification | NO DRAFT
+  Why: Feedback was already requested on or after the latest completed order.
+
+Leela (C108) | WhatsApp | NO DRAFT
+  Why: Feedback was already requested on or after the latest completed order.

@@ -1,0 +1,32 @@
+{
+  "feedback": {
+    "push": {
+      "title": "One for the kitchen, {name}",
+      "body": "How was your {item}? Tell us one thing to keep or change."
+    },
+    "whatsapp": {
+      "title": "",
+      "body": "Hi {name}, how was your {item}? If you could send one note to the chef, what would it say?"
+    }
+  },
+  "food_nudge": {
+    "push": {
+      "title": "{weekday} has a suggestion",
+      "body": "{name}, your calendar says {weekday}. Your menu says {item}. Shall we call it a plan?"
+    },
+    "whatsapp": {
+      "title": "",
+      "body": "Hi {name}, we have a very serious {weekday} question: is it a {item} kind of day?"
+    }
+  },
+  "welcome_back": {
+    "push": {
+      "title": "Hello again, {name}",
+      "body": "In the mood for {item}? Drop by whenever you’re in the neighbourhood."
+    },
+    "whatsapp": {
+      "title": "",
+      "body": "Hi {name}, fancy stopping by for {item}? It would be lovely to see you whenever you’re nearby."
+    }
+  }
+}

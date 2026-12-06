@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f7f2"><meta name="description" content="Explore how fictional restaurant orders become relevant, consent-aware loyalty message drafts."><title>Message Studio · FineTray</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaW5lVHJheSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTciIGZpbGw9IiNlYzY0MzgiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiNmZmY5ZWQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTIxIDQ4VjE3aDI0TTIyIDMyaDE3Ii8+PC9zdmc+Cg=="><style>*{box-sizing:border-box} :root{--ink:#232a27;--muted:#5e6861;--line:#dcded5;--page:#f7f7f2;--accent:#dc542c;--green:#264c3b} body{margin:0;background:var(--page);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}button,select{font:inherit;color:inherit} button,a{touch-action:manipulation}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #df622e;outline-offset:3px}button:disabled{cursor:not-allowed} [hidden]{display:none!important}h1,h2,h3,p{margin:0} [data-icon]{display:inline-block;flex:none;width:17px;height:17px;background:currentColor;mask:var(--icon) center/contain no-repeat;-webkit-mask:var(--icon) center/contain no-repeat} .frame{width:min(1260px,calc(100% - 80px));margin:auto}.top{border-bottom:1px solid var(--line);background:#fbfbf7}.nav{height:66px;display:flex;align-items:center;gap:18px}.brand{font-weight:750;font-size:23px;letter-spacing:-1.3px;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:9px}.mark{display:inline-block;width:29px;height:29px;background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaW5lVHJheSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTciIGZpbGw9IiNlYzY0MzgiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiNmZmY5ZWQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTIxIDQ4VjE3aDI0TTIyIDMyaDE3Ii8+PC9zdmc+Cg==') center/contain no-repeat;color:transparent}.slash{color:#b9bdb4;font-weight:300;font-size:25px}.workspace-name,.guide{font-size:13px;font-weight:560}.flex{flex:1}.sandbox,.guide,.date,.eyebrow,.channels,.channels button,.reason,.side-foot,.primary,.ledger-sub,#undo,footer span,.stage-top,.screen-label,.person,.roster-title,.panel-head,.dialog-head{display:flex;align-items:center}.sandbox{gap:7px;font:600 11px monospace;letter-spacing:.3px;background:#eaf0e5;color:#36553c;border:1px solid #d9e2d2;border-radius:20px;padding:6px 10px}.sandbox i{background:#5d8059;width:6px;height:6px;border-radius:100%}.guide,.close,#undo{border:none;background:transparent}.guide{gap:6px;padding:8px}.intro{display:flex;align-items:center;justify-content:space-between;margin:32px 0 26px;gap:16px}.eyebrow,.date small,.screen-label,.stage-tag,.count,.side-foot,.person small,.stage-top,.time,.ledger-sub,.appname,th,footer,.chip{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}.eyebrow,.date small,.screen-label,.stage-tag,th{font-size:10px;letter-spacing:1.25px;font-weight:650}.eyebrow{gap:9px;color:var(--muted)}.bar{height:2px;width:22px;background:var(--accent)}h1{font-size:clamp(38px,4vw,57px);line-height:1.04;letter-spacing:-3px;font-weight:590;margin:10px 0 8px}h1 span{color:var(--accent)}.intro p,.caption,.reason p{font-size:14px;color:var(--muted);line-height:1.5}.date{gap:11px;padding:11px 16px;border-left:1px solid #d2d7cc}.date i{width:20px;height:20px;color:#526255}.date small{display:block;color:var(--muted);font-size:9px}.date b{font-size:14px;display:block;margin-top:4px}.layout{display:grid;grid-template-columns:minmax(210px,25%) minmax(0,1fr);gap:20px;align-items:start}.panel{background:#fdfdf9;border:1px solid var(--line);border-radius:15px;overflow:hidden}.roster-title{justify-content:space-between;padding:23px 20px 0}.roster-title h2{font-size:20px;letter-spacing:-.6px}.count{font-size:11px;font-weight:bold;background:#edeee6;color:#505b4e;border-radius:5px;padding:4px 7px}.caption{font-size:13px;padding:5px 20px 20px}.people{display:flex;flex-direction:column;padding:0 10px;gap:3px}.person{width:100%;border:1px solid transparent;border-radius:8px;background:transparent;text-align:left;padding:10px;gap:12px;min-height:52px}.person:hover{background:#f2f3ec}.person[aria-pressed=true]{background:#fff0e5;border:1px solid #efccb8}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--avbg);color:var(--avfg);font-size:15px;font-weight:640}.person b{display:block;font-size:14px}.person small{display:block;color:#626c65;font-size:10px;margin-top:3px}.person .pointer{margin-left:auto;color:#a44020}.side-foot{border-top:1px solid var(--line);margin-top:15px;padding:14px 21px;color:var(--muted);gap:8px;font-size:11px}.workspace{display:grid;gap:17px}.panel-head{padding:20px 23px 16px;justify-content:space-between;gap:12px}.panel-head h2{font-size:25px;letter-spacing:-1px;font-weight:620;margin-top:6px}.step{font-size:10px;letter-spacing:0;background:#eeeeE6;padding:2px 5px;border-radius:3px;color:#575f54}.channels{padding:3px;border:1px solid var(--line);border-radius:8px;background:#f0f1e9;gap:2px}.channels button{border:1px solid transparent;background:transparent;border-radius:5px;padding:7px 10px;font-size:12px;gap:6px;color:var(--muted);font-weight:590}.channels button[aria-pressed=true]{background:white;border:1px solid #d3d7c9;color:var(--ink);box-shadow:0 1px 2px #23372412}.channels i{width:14px;height:14px}.stage{isolation:isolate;position:relative;overflow:hidden;margin:0 17px;background:#294b3c;padding:20px 24px 27px;border-radius:11px;color:#fff;min-height:212px;display:flex;flex-direction:column;justify-content:space-between}.stage-top{z-index:1;gap:10px;justify-content:space-between;margin-bottom:22px}.screen-label{gap:8px;font-size:10px;color:#e4eadd}.stage-tag{font-size:9px;color:#dce6d2;border:1px solid #73917a;border-radius:4px;padding:4px 6px}.screen{position:relative;z-index:1;color:#24342b;border-radius:13px;background:#f4f5ed;padding:16px 18px;max-width:470px;box-shadow:0 5px 12px #122e201f;width:89%}.screen.chat{background:#dcf1c6;border-radius:2px 13px 13px 13px}.screen.blocked{background:#e8ebe3}.screen-top{display:flex;align-items:center;gap:8px;margin-bottom:10px}.smallmark{width:20px;height:20px;background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaW5lVHJheSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTciIGZpbGw9IiNlYzY0MzgiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiNmZmY5ZWQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTIxIDQ4VjE3aDI0TTIyIDMyaDE3Ii8+PC9zdmc+Cg==') center/contain no-repeat}.appname,.time{font-size:9px;letter-spacing:1px;font-weight:700}.time{font-weight:400;margin-left:auto;color:#5e685e;letter-spacing:0}.screen h3{font-size:16px;letter-spacing:-.25px;margin-bottom:4px}.screen p{font-size:14px;line-height:1.45}.stage-graphic{position:absolute;z-index:0;inset:0;pointer-events:none;opacity:.35}.stage-graphic div{position:absolute;right:-130px;top:-73px;border:1px solid #9cbe9b;border-radius:50%;width:310px;height:310px}.stage-graphic div:nth-child(2){transform:scale(1.18)}.stage-graphic div:nth-child(3){transform:scale(1.36)}.stage-graphic div:nth-child(4){transform:scale(1.54)}.stage-graphic div:nth-child(5){transform:scale(1.72)}.reason{gap:13px;padding:20px 23px;align-items:flex-start}.reason-icon{display:grid;place-items:center;background:#f0f1e8;border-radius:8px;width:34px;height:34px;color:#5b695b}.reason .eyebrow{font-size:9px}.reason h3{font-size:16px;margin:4px 0 2px}.reason p{font-size:13px}.primary{background:#233c2e;color:white;border:0;border-radius:7px;padding:10px 13px;gap:7px;font-size:12px;font-weight:600}.primary:hover{background:#35543d}.ledger-sub{justify-content:space-between;padding:0 23px 13px;color:var(--muted);font-size:11px;min-height:26px;gap:10px}#undo{font-size:11px;gap:5px;color:#9c4126;padding:2px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:320px;text-align:left;font-size:13px}th{background:#f2f3eb;text-transform:uppercase;font-size:9px;color:#5c685d;padding:9px 12px}td{padding:12px;border-top:1px solid #e8e9e1}td:first-child,th:first-child{padding-left:23px}td:first-child{font-weight:550}.dish{display:flex;gap:9px;align-items:center}.dish i{color:#606f5d}.chip{display:inline-block;background:#e9f0e3;color:#3c5f40;border-radius:20px;font-size:10px;padding:4px 8px}.chip.cancel{background:#f4e7df;color:#8a493c}footer{display:flex;justify-content:space-between;padding:23px 0 30px;font-size:10px;color:#626c63}footer span{gap:7px}dialog{background:#fafbf5;color:var(--ink);max-width:440px;width:calc(100% - 36px);border:1px solid #dadecf;border-radius:14px;padding:24px;box-shadow:0 20px 90px #15231d38}dialog::backdrop{background:#13281b73}.dialog-head{justify-content:space-between}.close{height:32px;width:32px;display:grid;place-items:center}.dialog-head+.x{display:none}dialog h2{margin:14px 0 8px;font-size:24px;letter-spacing:-1px}dialog p,dialog li{color:var(--muted);font-size:14px;line-height:1.55}dialog ol{padding-left:20px}dialog li{margin:8px 0}dialog label{display:block;margin-top:18px;font-size:12px;font-weight:bold}dialog select{width:100%;background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;margin:6px 0 18px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)} @media(max-width:850px){.frame{width:calc(100% - 36px)}.layout{grid-template-columns:190px minmax(0,1fr);gap:12px}.panel-head{padding:16px}.channels button{padding:6px}.stage{margin:0 12px;padding:16px}.screen{width:100%}.roster-title{padding:18px 14px 0}} @media(max-width:680px){.frame{width:calc(100% - 28px)}.nav{height:55px;gap:9px}.brand{font-size:20px}.workspace-name,.slash{display:none}.guide{font-size:12px}.intro{margin:24px 0 18px;align-items:flex-start}.date{padding:4px 0 4px 9px;align-self:center}.date i{display:none}.date b{font-size:11px}.intro p{font-size:13px;max-width:235px}h1{font-size:38px;letter-spacing:-2px}.layout{display:block}.roster{margin-bottom:12px}.roster-title{padding:12px 13px 5px;justify-content:flex-start;gap:9px}.roster-title h2{font-size:16px}.caption,.side-foot{display:none}.people{flex-direction:row;overflow-x:auto;padding:2px 10px 10px}.person{min-width:94px;width:auto;gap:7px;padding:6px;min-height:44px}.avatar{width:24px;height:24px;font-size:12px}.person b{font-size:12px}.pointer{display:none}.panel-head h2{font-size:21px}.panel-head{padding:14px}.channels button{font-size:11px;padding:6px}.reason{padding:16px}.primary{padding:8px;font-size:11px}.ledger-sub{padding:0 14px 10px;font-size:10px}.stage{min-height:185px}.screen{padding:13px}footer span:last-child{display:none}.date small,.eyebrow{font-size:9px}} @media(prefers-reduced-motion:no-preference){.screen{animation:arrive .22s ease-out}@keyframes arrive{from{opacity:.7;transform:translateY(3px)}to{opacity:1;transform:none}}}
+</style></head>
+<body><header class="top"><div class="frame nav"><a href="#" class="brand" aria-label="FineTray studio home"><span class="mark" aria-hidden="true">F</span>FineTray</a><span class="slash">/</span><span class="workspace-name">Loyalty Studio</span><span class="flex"></span><span class="sandbox"><i></i> Sandbox</span><button id="guide" class="guide"><i data-icon="circle-help"></i>Demo guide</button></div></header>
+<main class="frame"><div class="intro"><div><div class="eyebrow"><span class="bar"></span> LOYALTY WORKSPACE</div><h1>Message studio<span>.</span></h1><p>Explore how order history turns into a personal message.</p></div><div class="date"><i data-icon="calendar-days"></i><div><small>DEMO DATE</small><b>Fri, 04 Dec 2026</b></div></div></div>
+<div class="layout"><aside class="panel roster"><div class="roster-title"><h2>Customers</h2><span class="count">08</span></div><p class="caption">Select a fictional profile.</p><div id="people" class="people" aria-label="Fictional customers"></div><div class="side-foot"><i data-icon="flask-conical"></i> Sample dataset</div></aside>
+<div class="workspace"><section class="panel preview"><div class="panel-head"><div><div class="eyebrow"><span class="step">01</span> MESSAGE PREVIEW</div><h2 id="profile-head">Asha’s draft</h2></div><div class="channels" aria-label="Preview channel"><button id="push" type="button"><i data-icon="bell"></i>Push</button><button id="whatsapp" type="button"><i data-icon="message-circle"></i>WhatsApp</button></div></div><div class="stage" id="stage"><div class="stage-top"><span class="screen-label" id="channel-label"></span><span class="stage-tag">SIMULATION</span></div><div id="screen" class="screen" aria-live="polite"></div><div class="stage-graphic" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div></div></div><div class="reason"><div class="reason-icon"><i data-icon="list-filter"></i></div><div><div class="eyebrow">DECISION LOGIC</div><h3 id="decision"></h3><p id="reason"></p></div></div></section>
+<section class="panel ledger"><div class="panel-head"><div><div class="eyebrow"><span class="step">02</span> SOURCE DATA</div><h2>Order history</h2></div><button id="add" class="primary"><i data-icon="plus"></i>Add sample order</button></div><div class="ledger-sub"><span id="orders-summary"></span><button id="undo" hidden><i data-icon="undo-2"></i>Undo last addition</button></div><div class="table-wrap"><table><thead><tr><th>Item</th><th>Order date</th><th>Status</th></tr></thead><tbody id="orders"></tbody></table></div></section></div></div><footer><span><i data-icon="shield-check"></i> Preview only. No messages are sent.</span><span>FineTray / Loyalty Studio</span></footer></main>
+<dialog id="modal"><div class="dialog-head"><span class="eyebrow">LOYALTY STUDIO</span><button class="close" aria-label="Close dialog"><i data-icon="x"></i></button></div><div id="modal-content"></div></dialog><div id="announce" class="sr" role="status"></div><script type="module">/** Portable FineTray loyalty preview. Bundled fixtures are fictional; no delivery code. */
+export const DEMO_DATE = "2026-12-04";
+
+export const customers = [
+  {
+    "customer_id": "C101",
+    "first_name": "Asha",
+    "promo_push": true,
+    "promo_whatsapp": true,
+    "feedback_push": true,
+    "feedback_whatsapp": true,
+    "last_promo_date": null,
+    "last_feedback_date": null
+  },
+  {
+    "customer_id": "C102",
+    "first_name": "Ravi",
+    "promo_push": true,
+    "promo_whatsapp": true,
+    "feedback_push": true,
+    "feedback_whatsapp": true,
+    "last_promo_date": null,
+    "last_feedback_date": null
+  },
+  {
+    "customer_id": "C103",
+    "first_name": "Meera",
+    "promo_push": true,
+    "promo_whatsapp": true,
+    "feedback_push": true,
+    "feedback_whatsapp": true,
+    "last_promo_date": null,
+    "last_feedback_date": null
+  },
+  {
+    "customer_id": "C104",
+    "first_name": "Dev",
+    "promo_push": false,
+    "promo_whatsapp": false,
+    "feedback_push": false,
+    "feedback_whatsapp": false,
+    "last_promo_date": null,
+    "last_feedback_date": null
+  },
+  {
+    "customer_id": "C105",
+    "first_name": "Nisha",
+    "promo_push": true,
+    "promo_whatsapp": true,
+    "feedback_push": true,
+    "feedback_whatsapp": true,
+    "last_promo_date": "2026-12-02",
+    "last_feedback_date": null
+  },
+  {
+    "customer_id": "C106",
+    "first_name": "Kabir",
+    "promo_push": true,
+    "promo_whatsapp": true,
+    "feedback_push": true,
+    "feedback_whatsapp": true,
+    "last_promo_date": null,
+    "last_feedback_date": null
+  },
+  {
+    "customer_id": "C107",
+    "first_name": "Ishaan",
+    "promo_push": false,
+    "promo_whatsapp": true,
+    "feedback_push": true,
+    "feedback_whatsapp": false,
+    "last_promo_date": null,
+    "last_feedback_date": null
+  },
+  {
+    "customer_id": "C108",
+    "first_name": "Leela",
+    "promo_push": true,
+    "promo_whatsapp": true,
+    "feedback_push": true,
+    "feedback_whatsapp": true,
+    "last_promo_date": null,
+    "last_feedback_date": "2026-12-03"
+  }
+];
+
+export const orders = [
+  {
+    "order_id": "O1001",
+    "customer_id": "C101",
+    "order_date": "2026-12-03",
+    "item": "paneer biryani",
+    "category": "rice",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1002",
+    "customer_id": "C102",
+    "order_date": "2026-11-06",
+    "item": "margherita pizza",
+    "category": "pizza",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1003",
+    "customer_id": "C102",
+    "order_date": "2026-11-13",
+    "item": "margherita pizza",
+    "category": "pizza",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1004",
+    "customer_id": "C102",
+    "order_date": "2026-11-20",
+    "item": "margherita pizza",
+    "category": "pizza",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1005",
+    "customer_id": "C102",
+    "order_date": "2026-11-27",
+    "item": "margherita pizza",
+    "category": "pizza",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1006",
+    "customer_id": "C103",
+    "order_date": "2026-10-23",
+    "item": "filter coffee",
+    "category": "beverages",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1007",
+    "customer_id": "C103",
+    "order_date": "2026-10-30",
+    "item": "filter coffee",
+    "category": "beverages",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1008",
+    "customer_id": "C103",
+    "order_date": "2026-11-06",
+    "item": "filter coffee",
+    "category": "beverages",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1009",
+    "customer_id": "C103",
+    "order_date": "2026-11-13",
+    "item": "filter coffee",
+    "category": "beverages",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1010",
+    "customer_id": "C104",
+    "order_date": "2026-11-06",
+    "item": "masala dosa",
+    "category": "dosa",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1011",
+    "customer_id": "C104",
+    "order_date": "2026-11-13",
+    "item": "masala dosa",
+    "category": "dosa",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1012",
+    "customer_id": "C104",
+    "order_date": "2026-11-20",
+    "item": "masala dosa",
+    "category": "dosa",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1013",
+    "customer_id": "C104",
+    "order_date": "2026-11-27",
+    "item": "masala dosa",
+    "category": "dosa",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1014",
+    "customer_id": "C104",
+    "order_date": "2026-12-03",
+    "item": "masala dosa",
+    "category": "dosa",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1015",
+    "customer_id": "C105",
+    "order_date": "2026-11-06",
+    "item": "masala dosa",
+    "category": "dosa",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1016",
+    "customer_id": "C105",
+    "order_date": "2026-11-13",
+    "item": "masala dosa",
+    "category": "dosa",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1017",
+    "customer_id": "C105",
+    "order_date": "2026-11-20",
+    "item": "masala dosa",
+    "category": "dosa",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1018",
+    "customer_id": "C105",
+    "order_date": "2026-11-27",
+    "item": "masala dosa",
+    "category": "dosa",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1019",
+    "customer_id": "C106",
+    "order_date": "2026-11-20",
+    "item": "paneer biryani",
+    "category": "rice",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "O1020",
+    "customer_id": "C106",
+    "order_date": "2026-12-03",
+    "item": "margherita pizza",
+    "category": "pizza",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "O1021",
+    "customer_id": "C107",
+    "order_date": "2026-11-06",
+    "item": "paneer tikka",
+    "category": "starters",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1022",
+    "customer_id": "C107",
+    "order_date": "2026-11-13",
+    "item": "paneer tikka",
+    "category": "starters",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1023",
+    "customer_id": "C107",
+    "order_date": "2026-11-20",
+    "item": "paneer tikka",
+    "category": "starters",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1024",
+    "customer_id": "C107",
+    "order_date": "2026-11-27",
+    "item": "paneer tikka",
+    "category": "starters",
+    "status": "completed"
+  },
+  {
+    "order_id": "O1025",
+    "customer_id": "C108",
+    "order_date": "2026-12-03",
+    "item": "filter coffee",
+    "category": "beverages",
+    "status": "completed"
+  }
+];
+
+const templates = {
+  "feedback": {
+    "push": {
+      "title": "One for the kitchen, {name}",
+      "body": "How was your {item}? Tell us one thing to keep or change."
+    },
+    "whatsapp": {
+      "title": "",
+      "body": "Hi {name}, how was your {item}? If you could send one note to the chef, what would it say?"
+    }
+  },
+  "food_nudge": {
+    "push": {
+      "title": "{weekday} has a suggestion",
+      "body": "{name}, your calendar says {weekday}. Your menu says {item}. Shall we call it a plan?"
+    },
+    "whatsapp": {
+      "title": "",
+      "body": "Hi {name}, we have a very serious {weekday} question: is it a {item} kind of day?"
+    }
+  },
+  "welcome_back": {
+    "push": {
+      "title": "Hello again, {name}",
+      "body": "In the mood for {item}? Drop by whenever you’re in the neighbourhood."
+    },
+    "whatsapp": {
+      "title": "",
+      "body": "Hi {name}, fancy stopping by for {item}? It would be lovely to see you whenever you’re nearby."
+    }
+  }
+};
+
+const CHANNELS = ['push', 'whatsapp'];
+const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const DAY_MS = 86400000;
+
+// UTC day numbers avoid host-timezone and daylight-saving differences.
+function dayNumber(iso) {
+  if (typeof iso !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) {
+    throw new Error(`Invalid ISO date: ${iso}`);
+  }
+  const timestamp = Date.parse(`${iso}T00:00:00.000Z`);
+  if (!Number.isFinite(timestamp) || new Date(timestamp).toISOString().slice(0, 10) !== iso || iso.startsWith('0000')) {
+    throw new Error(`Invalid ISO date: ${iso}`);
+  }
+  return timestamp / DAY_MS;
+}
+
+function weekday(day) {
+  return ((day + 3) % 7 + 7) % 7;
+}
+
+function capitalize(value) {
+  return value ? value[0].toUpperCase() + value.slice(1).toLowerCase() : value;
+}
+
+function favourite(rows) {
+  const counts = new Map();
+  for (const row of rows) counts.set(row.item, (counts.get(row.item) || 0) + 1);
+  let best = rows[0].item;
+  for (const row of rows) {
+    if (counts.get(row.item) > counts.get(best)) best = row.item;
+  }
+  return best;
+}
+
+function chooseIntent(rows, today) {
+  if (!rows.length) return ['none', '', 'No completed order on or before the preview date.'];
+  const latest = rows[0];
+  const age = today - latest.day;
+  if (age <= 2) {
+    const when = ['today', 'yesterday', 'two days ago'][age];
+    return ['feedback', latest.item, `Most recent completed order: ${latest.item}, ${when}.`];
+  }
+  const days = [...new Set(rows.map(row => row.day))].sort((a, b) => a - b);
+  if (days.length >= 3) {
+    const gaps = days.slice(1).map((day, index) => day - days[index]).sort((a, b) => a - b);
+    const middle = Math.floor(gaps.length / 2);
+    const gap = gaps.length % 2 ? gaps[middle] : (gaps[middle - 1] + gaps[middle]) / 2;
+    if (age >= Math.max(14, gap * 2)) {
+      return ['welcome_back', favourite(rows), `${age} days since last visit; usual gap is ${gap} days across ${days.length} visit dates.`];
+    }
+  }
+  const weekly = rows.filter(row => today - row.day < 60 && weekday(row.day) === weekday(today));
+  const visits = new Map();
+  for (const row of weekly) {
+    if (!visits.has(row.category)) visits.set(row.category, new Set());
+    visits.get(row.category).add(row.day);
+  }
+  let category;
+  let visitCount = 0;
+  for (const [cat, dates] of visits) {
+    if (dates.size > visitCount) {
+      category = cat;
+      visitCount = dates.size;
+    }
+  }
+  if (visitCount >= 2) {
+    return ['food_nudge', favourite(weekly.filter(row => row.category === category)),
+      `${capitalize(category)} ordered on ${visitCount} different ${WEEKDAYS[weekday(today)]}s in the last 60 days.`];
+  }
+  return ['none', '', 'No recent meal, overdue visit pattern, or repeated same-weekday food preference.'];
+}
+
+/**
+ * Evaluate a local message draft; never sends messages or performs network I/O.
+ * Dates are YYYY-MM-DD strings. extraOrders append to the bundled CSV orders
+ * without mutating either array; cancelled and future orders are excluded.
+ * Returns the same nine fields as preview.py's Preview dataclass.
+ */
+export function evaluate(customerId, channel, asOf = DEMO_DATE, extraOrders = []) {
+  if (!CHANNELS.includes(channel)) throw new Error('Channel must be push or whatsapp');
+  const person = customers.find(customer => customer.customer_id === customerId);
+  if (!person) throw new Error(`Unknown customer ID. Choose: ${customers.map(customer => customer.customer_id).join(', ')}`);
+  const today = dayNumber(asOf);
+  const rows = [...orders, ...extraOrders]
+    .filter(row => row.customer_id === customerId && row.status.toLowerCase() === 'completed')
+    .map(row => ({ ...row, day: dayNumber(row.order_date) }))
+    .filter(row => row.day <= today)
+    .sort((a, b) => b.day - a.day || (a.order_id < b.order_id ? 1 : a.order_id > b.order_id ? -1 : 0));
+  const [kind, item, reason] = chooseIntent(rows, today);
+  const result = {
+    as_of: asOf,
+    customer_id: person.customer_id,
+    customer: person.first_name,
+    channel,
+    status: 'no_draft',
+    intent: kind,
+    reason,
+    title: '',
+    body: ''
+  };
+  if (kind === 'none') return result;
+  const purpose = kind === 'feedback' ? 'feedback' : 'promo';
+  if (!person[`${purpose}_${channel}`]) {
+    result.reason = `No explicit ${purpose} opt-in for this channel.`;
+    return result;
+  }
+  const last = person[`last_${purpose}_date`];
+  const lastDay = last ? dayNumber(last) : null;
+  if (lastDay !== null && lastDay > today) {
+    result.reason = 'Contact history is dated after the preview date; cannot verify the contact limit.';
+    return result;
+  }
+  if (lastDay !== null && purpose === 'feedback' && lastDay >= rows[0].day) {
+    result.reason = 'Feedback was already requested on or after the latest completed order.';
+    return result;
+  }
+  if (lastDay !== null && today - lastDay < 7) {
+    result.reason = `${capitalize(purpose)} contact limit: previous contact on ${last}; wait at least 7 days.`;
+    return result;
+  }
+  const fields = { name: person.first_name, item, weekday: WEEKDAYS[weekday(today)] };
+  const template = templates[kind][channel];
+  const format = text => text.replace(/\{(name|item|weekday)\}/g, (_, key) => fields[key]);
+  result.status = 'draft';
+  result.title = format(template.title);
+  result.body = format(template.body);
+  return result;
+}
+
+;{
+const iconMap={"users": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgMjF2LTJhNCA0IDAgMCAwLTQtNEg2YTQgNCAwIDAgMC00IDR2MiIgLz4KICA8cGF0aCBkPSJNMTYgMy4xMjhhNCA0IDAgMCAxIDAgNy43NDQiIC8+CiAgPHBhdGggZD0iTTIyIDIxdi0yYTQgNCAwIDAgMC0zLTMuODciIC8+CiAgPGNpcmNsZSBjeD0iOSIgY3k9IjciIHI9IjQiIC8+Cjwvc3ZnPgo=", "message-circle": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMi45OTIgMTYuMzQyYTIgMiAwIDAgMSAuMDk0IDEuMTY3bC0xLjA2NSAzLjI5YTEgMSAwIDAgMCAxLjIzNiAxLjE2OGwzLjQxMy0uOTk4YTIgMiAwIDAgMSAxLjA5OS4wOTIgMTAgMTAgMCAxIDAtNC43NzctNC43MTkiIC8+Cjwvc3ZnPgo=", "shopping-bag": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgMTBhNCA0IDAgMCAxLTggMCIgLz4KICA8cGF0aCBkPSJNMy4xMDMgNi4wMzRoMTcuNzk0IiAvPgogIDxwYXRoIGQ9Ik0zLjQgNS40NjdhMiAyIDAgMCAwLS40IDEuMlYyMGEyIDIgMCAwIDAgMiAyaDE0YTIgMiAwIDAgMCAyLTJWNi42NjdhMiAyIDAgMCAwLS40LTEuMmwtMi0yLjY2N0EyIDIgMCAwIDAgMTcgMkg3YTIgMiAwIDAgMC0xLjYuOHoiIC8+Cjwvc3ZnPgo=", "calendar-days": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNOCAydjMiIC8+CiAgPHBhdGggZD0iTTE2IDJ2MyIgLz4KICA8cmVjdCB4PSIzIiB5PSIzIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik0zIDloMTgiIC8+CiAgPHBhdGggZD0iTTggMTNoLjAxIiAvPgogIDxwYXRoIGQ9Ik0xMiAxM2guMDEiIC8+CiAgPHBhdGggZD0iTTE2IDEzaC4wMSIgLz4KICA8cGF0aCBkPSJNOCAxN2guMDEiIC8+CiAgPHBhdGggZD0iTTEyIDE3aC4wMSIgLz4KICA8cGF0aCBkPSJNMTYgMTdoLjAxIiAvPgo8L3N2Zz4K", "bell": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAuMjY4IDIxYTIgMiAwIDAgMCAzLjQ2NCAwIiAvPgogIDxwYXRoIGQ9Ik0zLjI2MiAxNS4zMjZBMSAxIDAgMCAwIDQgMTdoMTZhMSAxIDAgMCAwIC43NC0xLjY3M0MxOS40MSAxMy45NTYgMTggMTIuNDk5IDE4IDhBNiA2IDAgMCAwIDYgOGMwIDQuNDk5LTEuNDExIDUuOTU2LTIuNzM4IDcuMzI2IiAvPgo8L3N2Zz4K", "flask-conical": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQgMnY2YTIgMiAwIDAgMCAuMjQ1Ljk2bDUuNTEgMTAuMDhBMiAyIDAgMCAxIDE4IDIySDZhMiAyIDAgMCAxLTEuNzU1LTIuOTZsNS41MS0xMC4wOEEyIDIgMCAwIDAgMTAgOFYyIiAvPgogIDxwYXRoIGQ9Ik02LjQ1MyAxNWgxMS4wOTQiIC8+CiAgPHBhdGggZD0iTTguNSAyaDciIC8+Cjwvc3ZnPgo=", "shield-check": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjAgMTNjMCA1LTMuNSA3LjUtNy42NiA4Ljk1YTEgMSAwIDAgMS0uNjctLjAxQzcuNSAyMC41IDQgMTggNCAxM1Y2YTEgMSAwIDAgMSAxLTFjMiAwIDQuNS0xLjIgNi4yNC0yLjcyYTEuMTcgMS4xNyAwIDAgMSAxLjUyIDBDMTQuNTEgMy44MSAxNyA1IDE5IDVhMSAxIDAgMCAxIDEgMXoiIC8+CiAgPHBhdGggZD0ibTkgMTIgMiAyIDQtNCIgLz4KPC9zdmc+Cg==", "panels-top-left": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik0zIDloMTgiIC8+CiAgPHBhdGggZD0iTTkgMjFWOSIgLz4KPC9zdmc+Cg==", "undo-2": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNOSAxNCA0IDlsNS01IiAvPgogIDxwYXRoIGQ9Ik00IDloMTAuNWE1LjUgNS41IDAgMCAxIDUuNSA1LjUgNS41IDUuNSAwIDAgMS01LjUgNS41SDExIiAvPgo8L3N2Zz4K", "plus": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNSAxMmgxNCIgLz4KICA8cGF0aCBkPSJNMTIgNXYxNCIgLz4KPC9zdmc+Cg==", "list-filter": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiA1aDIwIiAvPgogIDxwYXRoIGQ9Ik02IDEyaDEyIiAvPgogIDxwYXRoIGQ9Ik05IDE5aDYiIC8+Cjwvc3ZnPgo=", "circle-check": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz4KICA8cGF0aCBkPSJtMTYgOS01LjUgNS41TDggMTIiIC8+Cjwvc3ZnPgo=", "x": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTggNiA2IDE4IiAvPgogIDxwYXRoIGQ9Im02IDYgMTIgMTIiIC8+Cjwvc3ZnPgo=", "arrow-up-right": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNyA3aDEwdjEwIiAvPgogIDxwYXRoIGQ9Ik03IDE3IDE3IDciIC8+Cjwvc3ZnPgo=", "chevron-down": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtNiA5IDYgNiA2LTYiIC8+Cjwvc3ZnPgo=", "radio": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtcmFkaW8iCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Ik00LjkgMTkuMUMxIDE1LjIgMSA4LjggNC45IDQuOSIgLz4KICA8cGF0aCBkPSJNNy44IDE2LjJjLTIuMy0yLjMtMi4zLTYuMSAwLTguNSIgLz4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIyIiAvPgogIDxwYXRoIGQ9Ik0xNi4yIDcuOGMyLjMgMi4zIDIuMyA2LjEgMCA4LjUiIC8+CiAgPHBhdGggZD0iTTE5LjEgNC45QzIzIDguOCAyMyAxNS4xIDE5LjEgMTkiIC8+Cjwvc3ZnPgo=", "lock-keyhole": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtbG9jay1rZXlob2xlIgogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjE2IiByPSIxIiAvPgogIDxyZWN0IHg9IjMiIHk9IjEwIiB3aWR0aD0iMTgiIGhlaWdodD0iMTIiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik03IDEwVjdhNSA1IDAgMCAxIDEwIDB2MyIgLz4KPC9zdmc+Cg==", "coffee": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtY29mZmVlIgogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMnYyIiAvPgogIDxwYXRoIGQ9Ik0xNCAydjIiIC8+CiAgPHBhdGggZD0iTTE2IDhhMSAxIDAgMCAxIDEgMXY4YTQgNCAwIDAgMS00IDRIN2E0IDQgMCAwIDEtNC00VjlhMSAxIDAgMCAxIDEtMWgxNGE0IDQgMCAxIDEgMCA4aC0xIiAvPgogIDxwYXRoIGQ9Ik02IDJ2MiIgLz4KPC9zdmc+Cg==", "utensils": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtdXRlbnNpbHMiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Ik0zIDJ2N2MwIDEuMS45IDIgMiAyaDRhMiAyIDAgMCAwIDItMlYyIiAvPgogIDxwYXRoIGQ9Ik03IDJ2MjAiIC8+CiAgPHBhdGggZD0iTTIxIDE1VjJhNSA1IDAgMCAwLTUgNXY2YzAgMS4xLjkgMiAyIDJoM1ptMCAwdjciIC8+Cjwvc3ZnPgo=", "file-text": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtZmlsZS10ZXh0IgogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgMkg2YTIgMiAwIDAgMC0yIDJ2MTZhMiAyIDAgMCAwIDIgMmgxMmEyIDIgMCAwIDAgMi0yVjdaIiAvPgogIDxwYXRoIGQ9Ik0xNCAydjRhMiAyIDAgMCAwIDIgMmg0IiAvPgogIDxwYXRoIGQ9Ik0xMCA5SDgiIC8+CiAgPHBhdGggZD0iTTE2IDEzSDgiIC8+CiAgPHBhdGggZD0iTTE2IDE3SDgiIC8+Cjwvc3ZnPgo=", "history": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtaGlzdG9yeSIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPHBhdGggZD0iTTMgMTJhOSA5IDAgMSAwIDktOSA5Ljc1IDkuNzUgMCAwIDAtNi43NCAyLjc0TDMgOCIgLz4KICA8cGF0aCBkPSJNMyAzdjVoNSIgLz4KICA8cGF0aCBkPSJNMTIgN3Y1bDQgMiIgLz4KPC9zdmc+Cg==", "clipboard-list": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtY2xpcGJvYXJkLWxpc3QiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxyZWN0IHdpZHRoPSI4IiBoZWlnaHQ9IjQiIHg9IjgiIHk9IjIiIHJ4PSIxIiByeT0iMSIgLz4KICA8cGF0aCBkPSJNMTYgNGgyYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg2YTIgMiAwIDAgMS0yLTJWNmEyIDIgMCAwIDEgMi0yaDIiIC8+CiAgPHBhdGggZD0iTTEyIDExaDQiIC8+CiAgPHBhdGggZD0iTTEyIDE2aDQiIC8+CiAgPHBhdGggZD0iTTggMTFoLjAxIiAvPgogIDxwYXRoIGQ9Ik04IDE2aC4wMSIgLz4KPC9zdmc+Cg==", "circle-help": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtY2lyY2xlLWhlbHAiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIiAvPgogIDxwYXRoIGQ9Ik05LjA5IDlhMyAzIDAgMCAxIDUuODMgMWMwIDItMyAzLTMgMyIgLz4KICA8cGF0aCBkPSJNMTIgMTdoLjAxIiAvPgo8L3N2Zz4K", "pizza": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtcGl6emEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Im0xMiAxNC0xIDEiIC8+CiAgPHBhdGggZD0ibTEzLjc1IDE4LjI1LTEuMjUgMS40MiIgLz4KICA8cGF0aCBkPSJNMTcuNzc1IDUuNjU0YTE1LjY4IDE1LjY4IDAgMCAwLTEyLjEyMSAxMi4xMiIgLz4KICA8cGF0aCBkPSJNMTguOCA5LjNhMSAxIDAgMCAwIDIuMSA3LjciIC8+CiAgPHBhdGggZD0iTTIxLjk2NCAyMC43MzJhMSAxIDAgMCAxLTEuMjMyIDEuMjMybC0xOC01YTEgMSAwIDAgMS0uNjk1LTEuMjMyQTE5LjY4IDE5LjY4IDAgMCAxIDE1LjczMiAyLjAzN2ExIDEgMCAwIDEgMS4yMzIuNjk1eiIgLz4KPC9zdmc+Cg==", "soup": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtc291cCIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPHBhdGggZD0iTTEyIDIxYTkgOSAwIDAgMCA5LTlIM2E5IDkgMCAwIDAgOSA5WiIgLz4KICA8cGF0aCBkPSJNNyAyMWgxMCIgLz4KICA8cGF0aCBkPSJNMTkuNSAxMiAyMiA2IiAvPgogIDxwYXRoIGQ9Ik0xNi4yNSAzYy4yNy4xLjguNTMuNzUgMS4zNi0uMDYuODMtLjkzIDEuMi0xIDIuMDItLjA1Ljc4LjM0IDEuMjQuNzMgMS42MiIgLz4KICA8cGF0aCBkPSJNMTEuMjUgM2MuMjcuMS44LjUzLjc0IDEuMzYtLjA1LjgzLS45MyAxLjItLjk4IDIuMDItLjA2Ljc4LjMzIDEuMjQuNzIgMS42MiIgLz4KICA8cGF0aCBkPSJNNi4yNSAzYy4yNy4xLjguNTMuNzUgMS4zNi0uMDYuODMtLjkzIDEuMi0xIDIuMDItLjA1Ljc4LjM0IDEuMjQuNzQgMS42MiIgLz4KPC9zdmc+Cg==", "chevron-right": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtY2hldnJvbi1yaWdodCIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPHBhdGggZD0ibTkgMTggNi02LTYtNiIgLz4KPC9zdmc+Cg=="};
+const $ = id => document.getElementById(id);
+const palette=[['#f8d8ba','#864d2b'],['#d4e6d6','#3d6448'],['#ddd9f2','#65508b'],['#cfe2e9','#405c70'],['#efe2ad','#705922'],['#ead5c8','#764f38'],['#d5dfef','#4a6189'],['#ecd4dc','#805264']];
+const channels={push:'Push notification',whatsapp:'WhatsApp message'};
+const labels={feedback:'Post-visit feedback',food_nudge:'Playful food nudge',welcome_back:'Welcome-back note',none:'No matching pattern'};
+const menu=[...new Map(orders.map(o=>[o.item,{item:o.item,category:o.category}])).values()];
+let selected='C101',channel='push',seq=0; const additions=[];
+const getPerson=()=>customers.find(p=>p.customer_id===selected);
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const icon=n=>`<i aria-hidden="true" data-icon="${n}" style="--icon:url('${iconMap[n]}')"></i>`;
+const dateStr=s=>new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(s+'T00:00:00Z'));
+function history(){return [...orders,...additions].filter(o=>o.customer_id===selected).sort((a,b)=>b.order_date.localeCompare(a.order_date)||b.order_id.localeCompare(a.order_id));}
+function render(){
+ const p=getPerson(),result=evaluate(selected,channel,DEMO_DATE,additions),draft=result.status==='draft';
+ $('people').innerHTML=customers.map((person,i)=>`<button class="person" data-id="${person.customer_id}" aria-pressed="${selected===person.customer_id}"><span class="avatar" style="--avbg:${palette[i][0]};--avfg:${palette[i][1]}">${person.first_name[0]}</span><span><b>${person.first_name}</b><small>${person.customer_id}</small></span>${selected===person.customer_id?'<span class="pointer">'+icon('chevron-right')+'</span>':''}</button>`).join('');
+ $('profile-head').textContent=`${p.first_name}’s draft`;
+ for(const ch of ['push','whatsapp'])$(ch).setAttribute('aria-pressed',String(channel===ch));
+ $('channel-label').innerHTML=icon(channel==='push'?'bell':'message-circle')+' '+channels[channel].toUpperCase();
+ $('screen').className='screen '+(!draft?'blocked':channel==='whatsapp'?'chat':'');
+ $('screen').innerHTML=`<div class="screen-top">${draft?'<span class="smallmark"></span>':icon('lock-keyhole')}<span class="appname">${draft?'FineTray':'DRAFT WITHHELD'}</span><span class="time">${draft?'Draft preview':'Not sent'}</span></div>`;
+ function line(tag,txt){if(!txt)return;const el=document.createElement(tag);el.textContent=txt;$('screen').append(el);}
+ if(draft){line('h3',result.title);line('p',result.body);} else {line('h3','No draft');line('p','No customer-facing message is suggested for this channel.');}
+ $('decision').textContent=draft?labels[result.intent]:'Why there’s no draft';$('reason').textContent=result.reason;
+ const rows=history(),n=rows.filter(o=>o.status==='completed').length;
+ $('orders-summary').textContent=`${n} completed ${n===1?'order':'orders'} · ${p.customer_id}`;
+ $('undo').hidden=!additions.some(o=>o.customer_id===selected);
+ $('orders').innerHTML=rows.map(o=>`<tr><td><span class="dish">${icon(o.category==='pizza'?'pizza':o.item.includes('coffee')?'coffee':'utensils')} ${cap(o.item)}</span></td><td>${dateStr(o.order_date)}</td><td><span class="chip ${o.status==='completed'?'':'cancel'}">${cap(o.status)}</span></td></tr>`).join('')||'<tr><td colspan="3">No orders in this profile.</td></tr>';
+}
+const announce = msg => {$('announce').textContent=msg;};
+$('people').addEventListener('click',e=>{const btn=e.target.closest('[data-id]');if(!btn)return;selected=btn.dataset.id;render();$('people').querySelector(`[data-id="${selected}"]`).focus({preventScroll:true});});
+for(const ch of ['push','whatsapp'])$(ch).onclick=()=>{channel=ch;render();};
+const modal=$('modal');modal.querySelector('.close').onclick=()=>modal.close();modal.onclick=e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close();}};
+function openModal(content){$('modal-content').innerHTML=content;modal.setAttribute('aria-labelledby','dialog-title');modal.showModal();}
+$('add').onclick=()=>{
+ const p=getPerson();openModal(`<h2 id="dialog-title">Add a sample order</h2><p>Record a fictional completed purchase for <strong>${p.first_name}</strong> on 04 Dec 2026. This only changes the current demo.</p><form id="order-form"><label for="dish">Menu item</label><select id="dish">${menu.map((m,i)=>`<option value="${i}">${cap(m.item)}</option>`).join('')}</select><button class="primary" type="submit">${icon('plus')}Add order &amp; preview</button></form>`);
+ $('order-form').onsubmit=e=>{e.preventDefault();const m=menu[Number($('dish').value)];if(!m)return;additions.push({order_id:'SIM'+String(++seq).padStart(8,'0'),customer_id:selected,order_date:DEMO_DATE,item:m.item,category:m.category,status:'completed'});modal.close();render();announce('Sample order added. Draft recalculated.');};};
+$('undo').onclick=()=>{for(let i=additions.length-1;i>=0;i--){if(additions[i].customer_id===selected){additions.splice(i,1);break;}}render();announce('Last sample order removed. Draft recalculated.');};
+$('guide').onclick=()=>openModal('<h2 id="dialog-title">A one-minute walkthrough</h2><ol><li>Select <strong>Ravi</strong>. Four Friday pizza orders explain the playful suggestion.</li><li>Choose <strong>Add sample order</strong> and confirm a dish. The count rises and feedback for today’s meal takes priority. Undo to restore the original draft.</li><li>Select <strong>Ishaan</strong>. Compare Push with WhatsApp to show how the same history leads to different results depending on opt-in.</li></ol><p>Fictional data, fixed demo date. Changes reset on refresh. Nothing is sent.</p>');
+for(const el of document.querySelectorAll('[data-icon]'))el.style.setProperty('--icon',`url('${iconMap[el.dataset.icon]}')`);
+render();
+
+}
+</script></body><!-- Icon license: ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+ -->
+</html>

@@ -1,0 +1,9 @@
+customer_id,first_name,promo_push,promo_whatsapp,feedback_push,feedback_whatsapp,last_promo_date,last_feedback_date
+C101,Asha,yes,yes,yes,yes,,
+C102,Ravi,yes,yes,yes,yes,,
+C103,Meera,yes,yes,yes,yes,,
+C104,Dev,no,no,no,no,,
+C105,Nisha,yes,yes,yes,yes,2026-12-02,
+C106,Kabir,yes,yes,yes,yes,,
+C107,Ishaan,no,yes,yes,no,,
+C108,Leela,yes,yes,yes,yes,,2026-12-03

@@ -1,0 +1,26 @@
+order_id,customer_id,order_date,item,category,status
+O1001,C101,2026-12-03,paneer biryani,rice,completed
+O1002,C102,2026-11-06,margherita pizza,pizza,completed
+O1003,C102,2026-11-13,margherita pizza,pizza,completed
+O1004,C102,2026-11-20,margherita pizza,pizza,completed
+O1005,C102,2026-11-27,margherita pizza,pizza,completed
+O1006,C103,2026-10-23,filter coffee,beverages,completed
+O1007,C103,2026-10-30,filter coffee,beverages,completed
+O1008,C103,2026-11-06,filter coffee,beverages,completed
+O1009,C103,2026-11-13,filter coffee,beverages,completed
+O1010,C104,2026-11-06,masala dosa,dosa,completed
+O1011,C104,2026-11-13,masala dosa,dosa,completed
+O1012,C104,2026-11-20,masala dosa,dosa,completed
+O1013,C104,2026-11-27,masala dosa,dosa,completed
+O1014,C104,2026-12-03,masala dosa,dosa,completed
+O1015,C105,2026-11-06,masala dosa,dosa,completed
+O1016,C105,2026-11-13,masala dosa,dosa,completed
+O1017,C105,2026-11-20,masala dosa,dosa,completed
+O1018,C105,2026-11-27,masala dosa,dosa,completed
+O1019,C106,2026-11-20,paneer biryani,rice,cancelled
+O1020,C106,2026-12-03,margherita pizza,pizza,cancelled
+O1021,C107,2026-11-06,paneer tikka,starters,completed
+O1022,C107,2026-11-13,paneer tikka,starters,completed
+O1023,C107,2026-11-20,paneer tikka,starters,completed
+O1024,C107,2026-11-27,paneer tikka,starters,completed
+O1025,C108,2026-12-03,filter coffee,beverages,completed

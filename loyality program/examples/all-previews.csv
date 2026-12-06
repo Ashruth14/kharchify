@@ -1,0 +1,17 @@
+as_of,customer_id,customer,channel,status,intent,reason,title,body
+2026-12-04,C101,Asha,push,draft,feedback,"Most recent completed order: paneer biryani, yesterday.","One for the kitchen, Asha",How was your paneer biryani? Tell us one thing to keep or change.
+2026-12-04,C101,Asha,whatsapp,draft,feedback,"Most recent completed order: paneer biryani, yesterday.",,"Hi Asha, how was your paneer biryani? If you could send one note to the chef, what would it say?"
+2026-12-04,C102,Ravi,push,draft,food_nudge,Pizza ordered on 4 different Fridays in the last 60 days.,Friday has a suggestion,"Ravi, your calendar says Friday. Your menu says margherita pizza. Shall we call it a plan?"
+2026-12-04,C102,Ravi,whatsapp,draft,food_nudge,Pizza ordered on 4 different Fridays in the last 60 days.,,"Hi Ravi, we have a very serious Friday question: is it a margherita pizza kind of day?"
+2026-12-04,C103,Meera,push,draft,welcome_back,21 days since last visit; usual gap is 7 days across 4 visit dates.,"Hello again, Meera",In the mood for filter coffee? Drop by whenever you’re in the neighbourhood.
+2026-12-04,C103,Meera,whatsapp,draft,welcome_back,21 days since last visit; usual gap is 7 days across 4 visit dates.,,"Hi Meera, fancy stopping by for filter coffee? It would be lovely to see you whenever you’re nearby."
+2026-12-04,C104,Dev,push,no_draft,feedback,No explicit feedback opt-in for this channel.,,
+2026-12-04,C104,Dev,whatsapp,no_draft,feedback,No explicit feedback opt-in for this channel.,,
+2026-12-04,C105,Nisha,push,no_draft,food_nudge,Promo contact limit: previous contact on 2026-12-02; wait at least 7 days.,,
+2026-12-04,C105,Nisha,whatsapp,no_draft,food_nudge,Promo contact limit: previous contact on 2026-12-02; wait at least 7 days.,,
+2026-12-04,C106,Kabir,push,no_draft,none,No completed order on or before the preview date.,,
+2026-12-04,C106,Kabir,whatsapp,no_draft,none,No completed order on or before the preview date.,,
+2026-12-04,C107,Ishaan,push,no_draft,food_nudge,No explicit promo opt-in for this channel.,,
+2026-12-04,C107,Ishaan,whatsapp,draft,food_nudge,Starters ordered on 4 different Fridays in the last 60 days.,,"Hi Ishaan, we have a very serious Friday question: is it a paneer tikka kind of day?"
+2026-12-04,C108,Leela,push,no_draft,feedback,Feedback was already requested on or after the latest completed order.,,
+2026-12-04,C108,Leela,whatsapp,no_draft,feedback,Feedback was already requested on or after the latest completed order.,,
